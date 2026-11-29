@@ -1,4 +1,4 @@
-package com.svalerojgb.otodomo;
+package com.svalerojgb.otodama;
 
 import android.os.Bundle;
 

@@ -1,4 +1,4 @@
-package com.svalerojgb.otodomo;
+package com.svalerojgb.otodama;
 
 import android.content.Context;
 
@@ -21,6 +21,6 @@ public class ExampleInstrumentedTest {
     public void useAppContext() {
         // Context of the app under test.
         Context appContext = InstrumentationRegistry.getInstrumentation().getTargetContext();
-        assertEquals("com.svalerojgb.otodomo", appContext.getPackageName());
+        assertEquals("com.svalerojgb.otodama", appContext.getPackageName());
     }
 }

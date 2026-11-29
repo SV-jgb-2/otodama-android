@@ -3,13 +3,13 @@ plugins {
 }
 
 android {
-    namespace = "com.svalerojgb.otodomo"
+    namespace = "com.svalerojgb.otodama"
     compileSdk {
         version = release(37)
     }
 
     defaultConfig {
-        applicationId = "com.svalerojgb.otodomo"
+        applicationId = "com.svalerojgb.otodama"
         minSdk = 30
         targetSdk = 37
         versionCode = 1

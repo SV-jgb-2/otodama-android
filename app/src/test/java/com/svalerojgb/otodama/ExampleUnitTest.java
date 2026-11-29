@@ -1,4 +1,4 @@
-package com.svalerojgb.otodomo;
+package com.svalerojgb.otodama;
 
 import org.junit.Test;
 

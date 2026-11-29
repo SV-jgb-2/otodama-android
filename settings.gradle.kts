@@ -22,6 +22,6 @@ dependencyResolutionManagement {
     }
 }
 
-rootProject.name = "Otodomo"
+rootProject.name = "Otodama"
 include(":app")
  
