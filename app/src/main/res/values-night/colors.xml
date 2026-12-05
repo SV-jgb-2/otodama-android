@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- ==================== FONDOS ==================== -->
+    <color name="bg_screen">#161917</color>          <!-- Fondo oscuro cálido (Sumi) -->
+    <color name="bg_card">#202522</color>            <!-- Tarjetas elevadas en modo noche -->
+
+    <!-- ==================== TEXTOS ==================== -->
+    <color name="text_title">#EAE7E0</color>         <!-- Títulos claros sin deslumbrar -->
+    <color name="text_subtitle">#C2C7C1</color>      <!-- Subtítulos, fechas y metadatos suaves -->
+
+    <!-- ==================== BOTONES Y ACENTOS ==================== -->
+    <color name="btn_primary_bg">#8CC5A8</color>     <!-- Fondo botón principal (salvia luminoso) -->
+    <color name="btn_primary_text">#0B3323</color>   <!-- Texto oscuro legible encima del salvia -->
+    <color name="accent_warm">#F0A188</color>        <!-- Play, corazón favorito y destacados en noche -->
+    <color name="accent_text">#4E1B0C</color>        <!-- Texto/icono legible encima del acento -->
+
+    <!-- ==================== BORDES Y ESTADOS ==================== -->
+    <color name="border_subtle">#3B423D</color>      <!-- Líneas separadoras y bordes nocturnos -->
+    <color name="state_error">#FFB4AB</color>        <!-- Errores y botón eliminar en modo noche -->
+</resources>

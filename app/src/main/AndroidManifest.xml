@@ -2,6 +2,11 @@
 <manifest xmlns:android="http://schemas.android.com/apk/res/android"
     xmlns:tools="http://schemas.android.com/tools">
 
+    <!-- ==================== PERMISOS ==================== -->
+
+    <!-- Necesario para conectar con la API de Otodama (Retrofit / WireMock) -->
+    <uses-permission android:name="android.permission.INTERNET" />
+
     <application
         android:allowBackup="true"
         android:dataExtractionRules="@xml/data_extraction_rules"
@@ -10,9 +15,13 @@
         android:label="@string/app_name"
         android:roundIcon="@mipmap/ic_launcher_round"
         android:supportsRtl="true"
-        android:theme="@style/Theme.Otodama">
+        android:theme="@style/Theme.Otodama"
+        android:usesCleartextTraffic="true">
+        <!-- usesCleartextTraffic="true" permite tráfico HTTP local (sin HTTPS) para pruebas con WireMock/Spring Boot -->
+
+        <!-- ==================== ACTIVITIES ==================== -->
         <activity
-            android:name=".MainActivity"
+            android:name=".view.MainActivity"
             android:exported="true"
             android:windowSoftInputMode="adjustResize">
             <intent-filter>

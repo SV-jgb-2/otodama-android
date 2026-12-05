@@ -36,7 +36,15 @@ dependencies {
     implementation(libs.appcompat)
     implementation(libs.constraintlayout)
     implementation(libs.material)
-    testImplementation(libs.junit)
-    androidTestImplementation(libs.espresso.core)
-    androidTestImplementation(libs.ext.junit)
+    implementation(libs.recyclerview)
+
+    // Lombok: compileOnly para no empaquetarlo innecesariamente dentro del APK
+    compileOnly(libs.lombok)
+    annotationProcessor(libs.lombok)
+
+    // Retrofit + Gson
+    implementation(libs.retrofit)
+    implementation(libs.converter.gson)
+
+
 }
