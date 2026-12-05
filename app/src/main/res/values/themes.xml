@@ -1,9 +1,25 @@
 <resources xmlns:tools="http://schemas.android.com/tools">
-    <!-- Base application theme. -->
+    <!-- Tema único adaptativo: Android resuelve cada @color según Modo Día o Modo Noche -->
     <style name="Base.Theme.Otodama" parent="Theme.Material3.DayNight.NoActionBar">
-        <!-- Customize your light theme here. -->
-        <!-- <item name="colorPrimary">@color/my_light_primary</item> -->
-    </style>
+        <!-- Botones principales, FAB y elementos activos -->
+        <item name="colorPrimary">@color/btn_primary_bg</item>
+        <item name="colorOnPrimary">@color/btn_primary_text</item>
 
+        <!-- Acentos cálidos (Play, favoritos, chips secundarios) -->
+        <item name="colorSecondary">@color/accent_warm</item>
+        <item name="colorOnSecondary">@color/accent_text</item>
+
+        <!-- Fondo de pantallas y superficies (Cards, diálogos) -->
+        <item name="android:colorBackground">@color/bg_screen</item>
+        <item name="colorSurface">@color/bg_card</item>
+
+        <!-- Textos por defecto -->
+        <item name="colorOnSurface">@color/text_title</item>
+        <item name="colorOnSurfaceVariant">@color/text_subtitle</item>
+
+        <!-- Bordes y mensajes de error -->
+        <item name="colorOutlineVariant">@color/border_subtle</item>
+        <item name="colorError">@color/state_error</item>
+    </style>
     <style name="Theme.Otodama" parent="Base.Theme.Otodama" />
 </resources>

@@ -2,4 +2,30 @@
 <resources>
     <color name="black">#FF000000</color>
     <color name="white">#FFFFFFFF</color>
+
+    <!-- ==================== FONDOS ==================== -->
+    <color name="bg_screen">#F6F3EC</color>          <!-- Fondo general de las pantallas (Washi) -->
+    <color name="bg_card">#FDFBF7</color>            <!-- Fondo de tarjetas / Cards -->
+
+    <!-- ==================== TEXTOS ==================== -->
+    <color name="text_title">#222623</color>         <!-- Títulos y texto principal (Sumi) -->
+    <color name="text_subtitle">#555C56</color>      <!-- Subtítulos, fechas, autor, coordenadas -->
+
+    <!-- ==================== BOTONES Y ACENTOS ==================== -->
+    <color name="btn_primary_bg">#355E4B</color>     <!-- Fondo botón principal (Tokiwa-iro / Bosque) -->
+    <color name="btn_primary_text">#FFFFFF</color>   <!-- Texto/icono encima del botón principal -->
+    <color name="accent_warm">#B55D42</color>        <!-- Acento cálido: botón Play, corazón favorito -->
+    <color name="accent_text">#FFFFFF</color>        <!-- Texto/icono encima del acento cálido -->
+
+    <!-- ==================== BORDES Y ESTADOS ==================== -->
+    <color name="border_subtle">#D3CEC2</color>      <!-- Líneas separadoras y bordes de tarjetas -->
+    <color name="state_error">#BA1A1A</color>        <!-- Errores de validación / botón eliminar -->
+
+    <!-- ==================== EMOCIONES (CHINCHETAS DEL MAPA) ==================== -->
+    <color name="emotion_calm">#6FA8DC</color>        <!-- Azul sereno: Calma -->
+    <color name="emotion_nostalgia">#9D85C4</color>   <!-- Violeta lavanda: Nostalgia -->
+    <color name="emotion_euphoria">#F2A65A</color>    <!-- Naranja cálido: Euforia / Alegría -->
+    <color name="emotion_healing">#7BC47F</color>     <!-- Verde hoja suave: Sanación / Paz -->
+    <color name="emotion_mystery">#4A5D78</color>     <!-- Azul noche suave: Misterio -->
+    <color name="emotion_inspiration">#E07A9A</color> <!-- Magenta rosado suave: Inspiración -->
 </resources>

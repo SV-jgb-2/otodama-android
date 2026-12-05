@@ -1,3 +1,113 @@
+<?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <string name="app_name">Otodama</string>
+    <!-- ============================================================ -->
+    <!-- UNIVERSO OTODAMA: TÉRMINOS JAPONESES Y KANJIS (NO TRADUCIR)  -->
+    <!-- ============================================================ -->
+    <string name="app_name" translatable="false">Otodama</string>
+    <string name="app_name_kanji" translatable="false">Otodama · 音霊</string>
+    <string name="kanji_otodama" translatable="false">音霊</string>
+
+    <!-- Mi Refugio -->
+    <string name="term_kakurega" translatable="false">Kakurega</string>
+    <string name="term_kakurega_kanji" translatable="false">Kakurega (隠れ家)</string>
+    <string name="kanji_kakurega" translatable="false">隠れ家</string>
+
+    <!-- Notas (Notes) -->
+    <string name="term_tanzaku" translatable="false">Tanzaku</string>
+    <string name="term_tanzaku_kanji" translatable="false">Tanzaku (短冊)</string>
+    <string name="kanji_tanzaku" translatable="false">短冊</string>
+
+    <!-- Micro-Podcasts / Voz (Podcasts) -->
+    <string name="term_kotodama" translatable="false">Kotodama</string>
+    <string name="term_kotodama_kanji" translatable="false">Kotodama (言霊)</string>
+    <string name="kanji_kotodama" translatable="false">言霊</string>
+
+    <!-- Emociones (Emotions) -->
+    <string name="term_kokoro" translatable="false">Kokoro</string>
+    <string name="term_kokoro_kanji" translatable="false">Kokoro (心)</string>
+    <string name="kanji_kokoro" translatable="false">心</string>
+
+    <!-- Canciones / Ecos musicales (Songs) -->
+    <string name="term_hibiki" translatable="false">Hibiki</string>
+    <string name="term_hibiki_kanji" translatable="false">Hibiki (響き)</string>
+    <string name="kanji_hibiki" translatable="false">響き</string>
+
+    <!-- Rincones / Lugares (Spots) -->
+    <string name="term_ibasho" translatable="false">Ibasho</string>
+    <string name="term_ibasho_kanji" translatable="false">Ibasho (居場所)</string>
+    <string name="kanji_ibasho" translatable="false">居場所</string>
+
+    <!-- Rutas / Sendas Sonoras (Routes) -->
+    <string name="term_michi" translatable="false">Michi</string>
+    <string name="term_michi_kanji" translatable="false">Michi (道)</string>
+    <string name="kanji_michi" translatable="false">道</string>
+
+    <!-- ============================================================ -->
+    <!-- LEMA Y BIENVENIDA                                            -->
+    <!-- ============================================================ -->
+    <string name="app_tagline">El Wikiloc musical y emocional</string>
+
+    <!-- ============================================================ -->
+    <!-- MENÚ Y NAVEGACIÓN COMPARTIDA                                 -->
+    <!-- ============================================================ -->
+    <string name="nav_map">Mapa</string>
+    <string name="nav_favorites">Favoritos</string>
+    <string name="nav_profile">Perfil</string>
+    <string name="nav_settings">Ajustes</string>
+
+    <!-- ============================================================ -->
+    <!-- TÍTULOS Y SUBTÍTULOS DE PANTALLAS                            -->
+    <!-- ============================================================ -->
+    <string name="title_login">Iniciar sesión</string>
+    <string name="title_register">Crear cuenta</string>
+    <string name="title_map">Explorar Otodama (音霊)</string>
+    <string name="title_refuge">Mi Kakurega (隠れ家)</string>
+    <string name="subtitle_refuge">Tu refugio sonoro personal</string>
+    <string name="title_favorites">Mis favoritos</string>
+    <string name="subtitle_favorites">Tu colección disponible sin conexión</string>
+    <string name="title_profile">Mi perfil</string>
+    <string name="title_settings">Preferencias</string>
+
+    <!-- ============================================================ -->
+    <!-- ETIQUETAS DESCRIPTIVAS POR ENTIDAD                           -->
+    <!-- ============================================================ -->
+    <string name="label_tanzaku_desc">Notas colgadas</string>
+    <string name="label_kotodama_desc">Cápsulas de voz</string>
+    <string name="label_kokoro_desc">Estados del alma</string>
+    <string name="label_hibiki_desc">Ecos musicales</string>
+    <string name="label_ibasho_desc">Rincones sonoros</string>
+    <string name="label_michi_desc">Sendas sonoras</string>
+
+    <!-- ============================================================ -->
+    <!-- ACCIONES COMUNES Y BOTONES                                   -->
+    <!-- ============================================================ -->
+    <string name="action_login">Entrar</string>
+    <string name="action_guest">Explorar como invitado</string>
+    <string name="action_save">Guardar</string>
+    <string name="action_cancel">Cancelar</string>
+    <string name="action_edit">Editar</string>
+    <string name="action_delete">Eliminar</string>
+    <string name="action_listen">Escuchar</string>
+    <string name="action_add_tanzaku">Colgar un Tanzaku (短冊)</string>
+    <string name="action_add_ibasho">Crear un Ibasho (居場所)</string>
+
+    <!-- ============================================================ -->
+    <!-- DIÁLOGOS DE CONFIRMACIÓN Y ERRORES                           -->
+    <!-- ============================================================ -->
+    <string name="dialog_delete_title">Confirmar eliminación</string>
+    <string name="dialog_delete_message">¿Seguro que deseas eliminar este elemento? Esta acción no se puede deshacer.</string>
+    <string name="dialog_discard_title">Descartar cambios</string>
+    <string name="dialog_discard_message">Tienes cambios sin guardar. ¿Seguro que quieres salir?</string>
+    <string name="error_network">No se pudo conectar con el servidor de Otodama</string>
+    <string name="error_empty_field">Este campo es obligatorio</string>
+
+    <!-- ============================================================ -->
+    <!-- EMOCIONES (KOKORO)                                           -->
+    <!-- ============================================================ -->
+    <string name="emotion_calm">Calma</string>
+    <string name="emotion_nostalgia">Nostalgia</string>
+    <string name="emotion_euphoria">Euforia</string>
+    <string name="emotion_healing">Sanación</string>
+    <string name="emotion_mystery">Misterio</string>
+    <string name="emotion_inspiration">Inspiración</string>
 </resources>
