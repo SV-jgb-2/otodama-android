@@ -1,6 +1,7 @@
 package com.svalerojgb.otodama.view;
 
 import android.os.Bundle;
+import android.view.Menu;
 import android.view.MenuItem;
 
 import androidx.annotation.NonNull;
@@ -32,6 +33,7 @@ public class BasicActivity extends AppCompatActivity {
 
         Toolbar myToolbar = findViewById(R.id.my_toolbar);
         setSupportActionBar(myToolbar);
+
 
         // Inicializar la barra de navegación
         BottomNavigationView navView = findViewById(R.id.bottom_navigation);
@@ -72,9 +74,23 @@ public class BasicActivity extends AppCompatActivity {
         });
     }
 
+    @Override
+    public boolean onCreateOptionsMenu(Menu menu) {
+        getMenuInflater().inflate(R.menu.action_bar_menu, menu);
+        return true;
+    }
     // permite evaluar que botón del actionbar se ha pulsado
+    // 2. Evalúa qué botón de la Toolbar se ha pulsado
     @Override
     public boolean onOptionsItemSelected(@NonNull MenuItem item) {
+        int id = item.getItemId();
+        if (id == R.id.navigation_settings) {
+            // Aquí abriremos Ajustes (con Intent o NavController)
+            return true;
+        } else if (id == R.id.navigation_search) {
+            // Aquí activaremos la búsqueda
+            return true;
+        }
         return super.onOptionsItemSelected(item);
     }
 }

@@ -32,5 +32,19 @@
          tools:layout="@layout/fragment_profile"
          />
 
+    <fragment
+        android:id="@+id/navigation_settings"
+        android:name="com.svalerojgb.otodama.ui.Settings_Fragment"
+        android:label="@string/nav_settings"
+        tools:layout="@layout/fragment_settings"
+        />
+
+    <fragment
+        android:id="@+id/navigation_search"
+        android:name="com.svalerojgb.otodama.ui.Search_Fragment"
+        android:label="@string/nav_search"
+        tools:layout="@layout/fragment_search"
+        />
+
 
 </navigation>

@@ -54,6 +54,7 @@
     <string name="nav_favorites" translatable="false">Takaramono</string>
     <string name="nav_profile" translatable="false">Tabibito</string>
     <string name="nav_settings" translatable="false">Settings</string>
+    <string name="nav_search">Buscar</string>
 
     <!-- ============================================================ -->
     <!-- TÍTULOS Y SUBTÍTULOS DE PANTALLAS                            -->
@@ -110,4 +111,5 @@
     <string name="emotion_healing">Sanación</string>
     <string name="emotion_mystery">Misterio</string>
     <string name="emotion_inspiration">Inspiración</string>
+    <string name="title_search">title_search\n</string>
 </resources>
