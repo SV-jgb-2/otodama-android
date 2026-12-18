@@ -4,6 +4,7 @@
 
     <!-- ==================== PERMISOS ==================== -->
 
+
     <!-- Necesario para conectar con la API de Otodama (Retrofit / WireMock) -->
     <uses-permission android:name="android.permission.INTERNET" />
 
@@ -17,7 +18,9 @@
         android:supportsRtl="true"
         android:theme="@style/Theme.Otodama"
         android:usesCleartextTraffic="true">
+
         <!-- usesCleartextTraffic="true" permite tráfico HTTP local (sin HTTPS) para pruebas con WireMock/Spring Boot -->
+
 
         <!-- ==================== ACTIVITIES ==================== -->
         <activity

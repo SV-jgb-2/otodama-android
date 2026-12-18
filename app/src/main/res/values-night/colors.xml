@@ -3,6 +3,7 @@
     <!-- ==================== FONDOS ==================== -->
     <color name="bg_screen">#161917</color>          <!-- Fondo oscuro cálido (Sumi) -->
     <color name="bg_card">#202522</color>            <!-- Tarjetas elevadas en modo noche -->
+    <color name="nav_active_pill">#313F38</color>    <!-- Píldora activa bosque suave (BottomNav) -->
 
     <!-- ==================== TEXTOS ==================== -->
     <color name="text_title">#EAE7E0</color>         <!-- Títulos claros sin deslumbrar -->

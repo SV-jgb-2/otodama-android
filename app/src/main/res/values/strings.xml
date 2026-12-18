@@ -51,20 +51,20 @@
     <!-- MENÚ Y NAVEGACIÓN COMPARTIDA                                 -->
     <!-- ============================================================ -->
     <string name="nav_map">Mapa</string>
-    <string name="nav_favorites">Favoritos</string>
-    <string name="nav_profile">Perfil</string>
-    <string name="nav_settings">Ajustes</string>
+    <string name="nav_favorites" translatable="false">Takaramono</string>
+    <string name="nav_profile" translatable="false">Tabibito</string>
+    <string name="nav_settings" translatable="false">Settings</string>
 
     <!-- ============================================================ -->
     <!-- TÍTULOS Y SUBTÍTULOS DE PANTALLAS                            -->
     <!-- ============================================================ -->
     <string name="title_login">Iniciar sesión</string>
     <string name="title_register">Crear cuenta</string>
-    <string name="title_map">Explorar Otodama (音霊)</string>
-    <string name="title_refuge">Mi Kakurega (隠れ家)</string>
+    <string name="title_map">Otodama (音霊)</string>
+    <string name="title_refuge">Kakurega (隠れ家)</string>
     <string name="subtitle_refuge">Tu refugio sonoro personal</string>
-    <string name="title_favorites">Mis favoritos</string>
-    <string name="subtitle_favorites">Tu colección disponible sin conexión</string>
+    <string name="title_favorites">Takaramono (宝物)</string>
+    <string name="subtitle_favorites">Tesoros guardados</string>
     <string name="title_profile">Mi perfil</string>
     <string name="title_settings">Preferencias</string>
 
