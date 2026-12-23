@@ -11,6 +11,7 @@
 
         <!-- Fondo de pantallas y superficies (Cards, diálogos) -->
         <item name="android:colorBackground">@color/bg_screen</item>
+        <item name="android:windowBackground">@color/bg_screen</item>
         <item name="colorSurface">@color/bg_card</item>
 
         <!-- Textos por defecto -->
@@ -20,6 +21,11 @@
         <!-- Bordes y mensajes de error -->
         <item name="colorOutlineVariant">@color/border_subtle</item>
         <item name="colorError">@color/state_error</item>
+
+        <!-- Fondo y píldora activa de BottomNavigationView -->
+        <item name="colorSurfaceContainer">@color/bg_card</item>
+        <item name="colorSecondaryContainer">@color/nav_active_pill</item>
+        <item name="colorOnSecondaryContainer">@color/btn_primary_bg</item>
     </style>
     <style name="Theme.Otodama" parent="Base.Theme.Otodama" />
 </resources>

@@ -9,21 +9,23 @@
     <!-- SHARED NAVIGATION & MENU                                     -->
     <!-- ============================================================ -->
     <string name="nav_map">Map</string>
-    <string name="nav_favorites">Favorites</string>
-    <string name="nav_profile">Profile</string>
+    <string name="nav_favorites">Takaramono</string>
+    <string name="nav_profile">Tabibito</string>
     <string name="nav_settings">Settings</string>
+    <string name="nav_search">Search</string>
+
 
     <!-- ============================================================ -->
     <!-- SCREEN TITLES & SUBTITLES                                    -->
     <!-- ============================================================ -->
     <string name="title_login">Sign in</string>
     <string name="title_register">Create account</string>
-    <string name="title_map">Explore Otodama (音霊)</string>
-    <string name="title_refuge">My Kakurega (隠れ家)</string>
+    <string name="title_map">Otodama (音霊)</string>
+    <string name="title_refuge">Kakurega (隠れ家)</string>
     <string name="subtitle_refuge">Your personal soundscape refuge</string>
-    <string name="title_favorites">My favorites</string>
-    <string name="subtitle_favorites">Your offline collection</string>
-    <string name="title_profile">My profile</string>
+    <string name="title_favorites">Takaramono (宝物)</string>
+    <string name="subtitle_favorites">hidden treasures</string>
+    <string name="title_profile">Tabibito (宝物)</string>
     <string name="title_settings">Settings</string>
 
     <!-- ============================================================ -->
@@ -68,4 +70,5 @@
     <string name="emotion_healing">Healing</string>
     <string name="emotion_mystery">Mystery</string>
     <string name="emotion_inspiration">Inspiration</string>
+    <string name="title_search">title_search\n</string>
 </resources>

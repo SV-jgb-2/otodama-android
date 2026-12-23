@@ -6,6 +6,7 @@
     <!-- ==================== FONDOS ==================== -->
     <color name="bg_screen">#F6F3EC</color>          <!-- Fondo general de las pantallas (Washi) -->
     <color name="bg_card">#FDFBF7</color>            <!-- Fondo de tarjetas / Cards -->
+    <color name="nav_active_pill">#DCE5DF</color>    <!-- Píldora activa verde suave (BottomNav) -->
 
     <!-- ==================== TEXTOS ==================== -->
     <color name="text_title">#222623</color>         <!-- Títulos y texto principal (Sumi) -->
