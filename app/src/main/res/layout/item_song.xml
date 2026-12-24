@@ -1,0 +1,128 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.google.android.material.card.MaterialCardView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:layout_marginBottom="12dp"
+    app:cardBackgroundColor="@color/bg_card"
+    app:cardCornerRadius="16dp"
+    app:cardElevation="0dp"
+    app:strokeColor="@color/border_subtle"
+    app:strokeWidth="1dp">
+
+    <androidx.constraintlayout.widget.ConstraintLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:padding="12dp">
+
+        <!-- contenedor con bordes redondos para la caratula -->
+        <com.google.android.material.card.MaterialCardView
+            android:id="@+id/card_song_cover"
+            android:layout_width="76dp"
+            android:layout_height="76dp"
+            app:cardBackgroundColor="@color/nav_active_pill"
+            app:cardCornerRadius="12dp"
+            app:cardElevation="0dp"
+            app:strokeWidth="0dp"
+            app:layout_constraintBottom_toBottomOf="parent"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toTopOf="parent">
+
+            <ImageView
+                android:id="@+id/iv_song_cover"
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:contentDescription="@string/cd_song_cover"
+                android:padding="14dp"
+                android:scaleType="fitCenter"
+                android:src="@drawable/refuge"
+                app:tint="@color/btn_primary_bg" />
+        </com.google.android.material.card.MaterialCardView>
+
+        <TextView
+            android:id="@+id/tv_song_title"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="12dp"
+            android:ellipsize="end"
+            android:maxLines="1"
+            android:textColor="@color/text_title"
+            android:textSize="16sp"
+            android:textStyle="bold"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintStart_toEndOf="@id/card_song_cover"
+            app:layout_constraintTop_toTopOf="@id/card_song_cover"
+            tools:text="Fan de ti" />
+
+        <TextView
+            android:id="@+id/tv_song_artist"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="2dp"
+            android:ellipsize="end"
+            android:maxLines="1"
+            android:textColor="@color/text_subtitle"
+            android:textSize="13sp"
+            app:layout_constraintEnd_toEndOf="@id/tv_song_title"
+            app:layout_constraintStart_toStartOf="@id/tv_song_title"
+            app:layout_constraintTop_toBottomOf="@id/tv_song_title"
+            tools:text="Sidecars" />
+
+        <!-- chip publico/privado con su icono -->
+        <com.google.android.material.chip.Chip
+            android:id="@+id/chip_song_visibility"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="8dp"
+            android:clickable="false"
+            android:focusable="false"
+            android:textSize="12sp"
+            app:chipCornerRadius="999dp"
+            app:chipEndPadding="6dp"
+            app:chipIconSize="14dp"
+            app:chipMinHeight="26dp"
+            app:chipStartPadding="6dp"
+            app:chipStrokeWidth="1dp"
+            app:ensureMinTouchTargetSize="false"
+            app:iconStartPadding="4dp"
+            app:layout_constraintBottom_toBottomOf="parent"
+            app:layout_constraintStart_toStartOf="@id/tv_song_title"
+            app:layout_constraintTop_toBottomOf="@id/tv_song_artist"
+            app:textEndPadding="4dp"
+            app:textStartPadding="4dp"
+            tools:text="Público" />
+
+        <!-- chip de la emocion al lado del de visibilidad, con puntito de color -->
+        <com.google.android.material.chip.Chip
+            android:id="@+id/chip_song_emotion"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="8dp"
+            android:clickable="false"
+            android:ellipsize="end"
+            android:focusable="false"
+            android:maxLines="1"
+            android:textColor="@color/text_title"
+            android:textSize="12sp"
+            app:chipCornerRadius="999dp"
+            app:chipEndPadding="8dp"
+            app:chipIcon="@drawable/ic_emotion_dot"
+            app:chipIconSize="10dp"
+            app:chipMinHeight="26dp"
+            app:chipStartPadding="6dp"
+            app:chipStrokeWidth="1dp"
+            app:ensureMinTouchTargetSize="false"
+            app:iconStartPadding="4dp"
+            app:layout_constrainedWidth="true"
+            app:layout_constraintBottom_toBottomOf="@id/chip_song_visibility"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintHorizontal_bias="0"
+            app:layout_constraintStart_toEndOf="@id/chip_song_visibility"
+            app:layout_constraintTop_toTopOf="@id/chip_song_visibility"
+            app:textEndPadding="2dp"
+            app:textStartPadding="4dp"
+            tools:text="Healing" />
+
+    </androidx.constraintlayout.widget.ConstraintLayout>
+</com.google.android.material.card.MaterialCardView>

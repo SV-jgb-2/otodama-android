@@ -28,4 +28,11 @@
         <item name="colorOnSecondaryContainer">@color/btn_primary_bg</item>
     </style>
     <style name="Theme.Otodama" parent="Base.Theme.Otodama" />
+
+    <!-- Cards, diálogos bordes redondos -->
+    <style name="ShapeAppearance.Otodama.RoundedCover" parent="">
+        <item name="cornerFamily">rounded</item>
+        <item name="cornerSize">12dp</item>
+    </style>
+
 </resources>

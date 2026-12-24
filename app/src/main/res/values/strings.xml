@@ -91,6 +91,8 @@
     <string name="action_listen">Escuchar</string>
     <string name="action_add_tanzaku">Colgar un Tanzaku (短冊)</string>
     <string name="action_add_ibasho">Crear un Ibasho (居場所)</string>
+    <string name="status_public">Público</string>
+    <string name="status_private">Privado</string>
 
     <!-- ============================================================ -->
     <!-- DIÁLOGOS DE CONFIRMACIÓN Y ERRORES                           -->
@@ -112,4 +114,9 @@
     <string name="emotion_mystery">Misterio</string>
     <string name="emotion_inspiration">Inspiración</string>
     <string name="title_search">title_search\n</string>
+
+    <!-- ============================================================ -->
+    <!-- CANCIONES (HIBIKI)                                           -->
+    <!-- ============================================================ -->
+    <string name="cd_song_cover">Carátula de la canción</string>
 </resources>

@@ -50,6 +50,8 @@
     <string name="action_listen">Listen</string>
     <string name="action_add_tanzaku">Hang a Tanzaku (短冊)</string>
     <string name="action_add_ibasho">Create an Ibasho (居場所)</string>
+    <string name="status_public">Public</string>
+    <string name="status_private">Private</string>
 
     <!-- ============================================================ -->
     <!-- CONFIRMATION DIALOGS & ERRORS                                -->
@@ -71,4 +73,9 @@
     <string name="emotion_mystery">Mystery</string>
     <string name="emotion_inspiration">Inspiration</string>
     <string name="title_search">title_search\n</string>
+
+    <!-- ============================================================ -->
+    <!-- CANCIONES (HIBIKI)                                           -->
+    <!-- ============================================================ -->
+    <string name="cd_song_cover">Song cover artwork</string>
 </resources>
