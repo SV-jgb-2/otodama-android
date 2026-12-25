@@ -2,6 +2,7 @@
 package com.svalerojgb.otodama.ui;
 
 import android.annotation.SuppressLint;
+import android.content.Intent;
 import android.os.Bundle;
 import android.view.View;
 import android.widget.Toast;
@@ -13,11 +14,13 @@ import androidx.fragment.app.Fragment;
 import androidx.recyclerview.widget.LinearLayoutManager;
 import androidx.recyclerview.widget.RecyclerView;
 
+import com.google.android.material.floatingactionbutton.FloatingActionButton;
 import com.svalerojgb.otodama.R;
 import com.svalerojgb.otodama.adapter.SongAdapter;
 import com.svalerojgb.otodama.contract.ListSongsContract;
 import com.svalerojgb.otodama.domain.Song;
 import com.svalerojgb.otodama.presenter.ListSongsPresenter;
+import com.svalerojgb.otodama.view.FormSongView;
 
 import java.util.ArrayList;
 import java.util.List;
@@ -44,6 +47,12 @@ public class RefugeFragment extends Fragment implements ListSongsContract.View {
 
         // 2. Crea el Presenter pasándole esta View
         presenter = new ListSongsPresenter(this);
+
+        FloatingActionButton fabAddSong = view.findViewById(R.id.fab_add_song);
+        fabAddSong.setOnClickListener(v -> {
+            Intent intent = new Intent(requireContext(), FormSongView.class);
+            startActivity(intent);
+        });
     }
 
     @Override

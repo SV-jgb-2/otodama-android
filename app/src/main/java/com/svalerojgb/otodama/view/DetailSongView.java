@@ -1,5 +1,6 @@
 package com.svalerojgb.otodama.view;
 
+import android.content.Intent;
 import android.content.res.ColorStateList;
 import android.graphics.Color;
 import android.os.Bundle;
@@ -73,7 +74,7 @@ public class DetailSongView extends AppCompatActivity implements DetailSongsCont
         // Lee el id que envía SongAdapter en el Intent
         songId = getIntent().getLongExtra("songId", -1L);
         if (songId == -1L) {
-            showErrorMessage(R.string.error_song_not_found);
+            showErrorMessage(R.string.error_404_song_not_found);
             finish();
             return;
         }
@@ -146,8 +147,11 @@ public class DetailSongView extends AppCompatActivity implements DetailSongsCont
         MaterialButton btnEdit = findViewById(R.id.btn_detail_edit);
         MaterialButton btnDelete = findViewById(R.id.btn_detail_delete);
 
-        // todo: abrir SongFormView en modo edición pasandole sondId
-        btnEdit.setOnClickListener((v -> showMessage(R.string.msg_edit_coming_soon)));
+        btnEdit.setOnClickListener(v -> {
+            Intent intent = new Intent(this, FormSongView.class);
+            intent.putExtra("songId", songId);
+            startActivity(intent);
+        });
         btnDelete.setOnClickListener(v -> confirmDelete());
     }
 
