@@ -1,0 +1,279 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/detail_root"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/bg_screen"
+    tools:context=".view.DetailSongView">
+
+    <!-- Toolbar superior con flecha atras -->
+    <androidx.appcompat.widget.Toolbar
+        android:id="@+id/toolbar_detail_song"
+        android:layout_width="0dp"
+        android:layout_height="?attr/actionBarSize"
+        android:background="@color/bg_screen"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        app:navigationIconTint="@color/text_title"
+        app:title="@string/title_song_detail"
+        app:titleTextColor="@color/text_title" />
+
+    <!-- ScrollView por si en pantallas pequenas no cabe todo -->
+    <ScrollView
+        android:layout_width="0dp"
+        android:layout_height="0dp"
+        android:clipToPadding="false"
+        android:padding="16dp"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/toolbar_detail_song">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical">
+
+            <!-- Caratula grande redondeada -->
+            <com.google.android.material.card.MaterialCardView
+                android:layout_width="180dp"
+                android:layout_height="180dp"
+                android:layout_gravity="center_horizontal"
+                android:layout_marginTop="8dp"
+                app:cardBackgroundColor="@color/nav_active_pill"
+                app:cardCornerRadius="20dp"
+                app:cardElevation="0dp"
+                app:strokeWidth="0dp">
+
+                <ImageView
+                    android:id="@+id/iv_detail_cover"
+                    android:layout_width="match_parent"
+                    android:layout_height="match_parent"
+                    android:contentDescription="@string/cd_song_cover"
+                    android:padding="32dp"
+                    android:scaleType="fitCenter"
+                    android:src="@drawable/refuge"
+                    app:tint="@color/btn_primary_bg" />
+            </com.google.android.material.card.MaterialCardView>
+
+            <!-- Titulo y artista -->
+            <TextView
+                android:id="@+id/tv_detail_title"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="16dp"
+                android:gravity="center"
+                android:textColor="@color/text_title"
+                android:textSize="22sp"
+                android:textStyle="bold"
+                tools:text="Nuvole Bianche" />
+
+            <TextView
+                android:id="@+id/tv_detail_artist"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="4dp"
+                android:gravity="center"
+                android:textColor="@color/text_subtitle"
+                android:textSize="15sp"
+                tools:text="Ludovico Einaudi" />
+
+            <!-- Fila de chips: Publico/Privado + Emocion -->
+            <LinearLayout
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_gravity="center_horizontal"
+                android:layout_marginTop="12dp"
+                android:gravity="center_vertical"
+                android:orientation="horizontal">
+
+                <com.google.android.material.chip.Chip
+                    android:id="@+id/chip_detail_visibility"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:clickable="false"
+                    android:focusable="false"
+                    android:textSize="12sp"
+                    app:chipCornerRadius="999dp"
+                    app:chipEndPadding="8dp"
+                    app:chipIconSize="14dp"
+                    app:chipMinHeight="28dp"
+                    app:chipStartPadding="6dp"
+                    app:chipStrokeWidth="1dp"
+                    app:ensureMinTouchTargetSize="false"
+                    app:iconStartPadding="4dp"
+                    tools:text="Público" />
+
+                <com.google.android.material.chip.Chip
+                    android:id="@+id/chip_detail_emotion"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginStart="8dp"
+                    android:clickable="false"
+                    android:focusable="false"
+                    android:textColor="@color/text_title"
+                    android:textSize="12sp"
+                    app:chipCornerRadius="999dp"
+                    app:chipEndPadding="8dp"
+                    app:chipIcon="@drawable/ic_emotion_dot"
+                    app:chipIconSize="10dp"
+                    app:chipMinHeight="28dp"
+                    app:chipStartPadding="6dp"
+                    app:chipStrokeWidth="1dp"
+                    app:ensureMinTouchTargetSize="false"
+                    app:iconStartPadding="4dp"
+                    tools:text="Healing" />
+            </LinearLayout>
+
+            <!-- Tarjeta con los metadatos de la cancion -->
+            <com.google.android.material.card.MaterialCardView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="20dp"
+                app:cardBackgroundColor="@color/bg_card"
+                app:cardCornerRadius="16dp"
+                app:cardElevation="0dp"
+                app:strokeColor="@color/border_subtle"
+                app:strokeWidth="1dp">
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="vertical"
+                    android:padding="16dp">
+
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="@string/label_personalized_name"
+                        android:textColor="@color/text_subtitle"
+                        android:textSize="12sp" />
+
+                    <TextView
+                        android:id="@+id/tv_detail_personalized_name"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_marginBottom="12dp"
+                        android:textColor="@color/text_title"
+                        android:textSize="15sp"
+                        tools:text="Deep breath at sunset" />
+
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="@string/label_album"
+                        android:textColor="@color/text_subtitle"
+                        android:textSize="12sp" />
+
+                    <TextView
+                        android:id="@+id/tv_detail_album"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_marginBottom="12dp"
+                        android:textColor="@color/text_title"
+                        android:textSize="15sp"
+                        tools:text="Una Mattina" />
+
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="@string/label_duration"
+                        android:textColor="@color/text_subtitle"
+                        android:textSize="12sp" />
+
+                    <TextView
+                        android:id="@+id/tv_detail_duration"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_marginBottom="12dp"
+                        android:textColor="@color/text_title"
+                        android:textSize="15sp"
+                        tools:text="5:57" />
+
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="@string/label_release_date"
+                        android:textColor="@color/text_subtitle"
+                        android:textSize="12sp" />
+
+                    <TextView
+                        android:id="@+id/tv_detail_release_date"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_marginBottom="12dp"
+                        android:textColor="@color/text_title"
+                        android:textSize="15sp"
+                        tools:text="2004-09-07" />
+
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="@string/label_rating"
+                        android:textColor="@color/text_subtitle"
+                        android:textSize="12sp" />
+
+                    <TextView
+                        android:id="@+id/tv_detail_rating"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_marginBottom="12dp"
+                        android:textColor="@color/text_title"
+                        android:textSize="15sp"
+                        tools:text="★ 4.9" />
+
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="@string/label_author"
+                        android:textColor="@color/text_subtitle"
+                        android:textSize="12sp" />
+
+                    <TextView
+                        android:id="@+id/tv_detail_author"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:textColor="@color/text_title"
+                        android:textSize="15sp"
+                        tools:text="Berto" />
+                </LinearLayout>
+            </com.google.android.material.card.MaterialCardView>
+
+            <!-- Botones Editar y Eliminar -->
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="20dp"
+                android:layout_marginBottom="16dp"
+                android:orientation="horizontal">
+
+                <com.google.android.material.button.MaterialButton
+                    android:id="@+id/btn_detail_edit"
+                    style="?attr/materialButtonOutlinedStyle"
+                    android:layout_width="0dp"
+                    android:layout_height="48dp"
+                    android:layout_marginEnd="8dp"
+                    android:layout_weight="1"
+                    android:text="@string/action_edit"
+                    android:textColor="@color/btn_primary_bg"
+                    app:cornerRadius="999dp"
+                    app:strokeColor="@color/border_subtle" />
+
+                <com.google.android.material.button.MaterialButton
+                    android:id="@+id/btn_detail_delete"
+                    android:layout_width="0dp"
+                    android:layout_height="48dp"
+                    android:layout_marginStart="8dp"
+                    android:layout_weight="1"
+                    android:text="@string/action_delete"
+                    android:textColor="@color/bg_screen"
+                    app:backgroundTint="@color/state_error"
+                    app:cornerRadius="999dp" />
+            </LinearLayout>
+
+        </LinearLayout>
+    </ScrollView>
+</androidx.constraintlayout.widget.ConstraintLayout>

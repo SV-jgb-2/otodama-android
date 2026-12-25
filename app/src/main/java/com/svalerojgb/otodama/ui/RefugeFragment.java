@@ -8,6 +8,7 @@ import android.widget.Toast;
 
 import androidx.annotation.NonNull;
 import androidx.annotation.Nullable;
+import androidx.annotation.StringRes;
 import androidx.fragment.app.Fragment;
 import androidx.recyclerview.widget.LinearLayoutManager;
 import androidx.recyclerview.widget.RecyclerView;
@@ -48,6 +49,7 @@ public class RefugeFragment extends Fragment implements ListSongsContract.View {
     @Override
     public void onResume() {
         super.onResume();
+        // Refresca la lista
         // 3. Pide las canciones de Berto (userId = 2) al entrar en Kakurega
         //  TODO: usar userId del usuario logueado
         presenter.listSongsByUser(2, null, null, null);
@@ -63,14 +65,13 @@ public class RefugeFragment extends Fragment implements ListSongsContract.View {
     }
 
     @Override
-    public void showMessage(String message) {
+    public void showMessage(@StringRes int messageResId) {
         if (!isAdded()) return;
-        Toast.makeText(requireContext(), message, Toast.LENGTH_SHORT).show();
+        Toast.makeText(requireContext(), messageResId, Toast.LENGTH_SHORT).show();
     }
-
     @Override
-    public void showErrorMessage(String errorMessage) {
+    public void showErrorMessage(@StringRes int errorResId) {
         if (!isAdded()) return; // por si el usuario cambia de pestaña antes de que responda la api, evita que requireContext() pete
-        Toast.makeText(requireContext(), errorMessage, Toast.LENGTH_LONG).show();
+        Toast.makeText(requireContext(), errorResId, Toast.LENGTH_LONG).show();
     }
 }

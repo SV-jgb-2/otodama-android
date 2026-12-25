@@ -104,6 +104,10 @@
     <string name="error_network">No se pudo conectar con el servidor de Otodama</string>
     <string name="error_empty_field">Este campo es obligatorio</string>
 
+    <string name="error_bad_request">El parámetro id debe ser un número entero válido</string>
+    <string name="error_not_found">No se encontró el recurso solicitado</string>
+
+
     <!-- ============================================================ -->
     <!-- EMOCIONES (KOKORO)                                           -->
     <!-- ============================================================ -->
@@ -119,4 +123,19 @@
     <!-- CANCIONES (HIBIKI)                                           -->
     <!-- ============================================================ -->
     <string name="cd_song_cover">Carátula de la canción</string>
+    <string name="title_song_detail">Detalle de canción</string>
+    <string name="label_album">Álbum</string>
+    <string name="label_personalized_name">Título personal</string>
+    <string name="label_duration">Duración</string>
+    <string name="label_release_date">Lanzamiento</string>
+    <string name="label_rating">Valoración</string>
+    <string name="label_author">Compartido por</string>
+    <string name="msg_edit_coming_soon">Edición disponible próximamente</string>
+
+    <string name="error_load_songs">No se pudieron cargar las canciones</string>
+    <string name="error_load_song">No se pudo cargar la canción</string>
+    <string name="error_song_not_found">Canción no encontrada</string>
+    <string name="error_delete_song">No se pudo eliminar la canción</string>
+    <string name="error_delete_song_conflict">No se puede eliminar: la canción está en uso</string>
+    <string name="msg_song_deleted">Canción eliminada correctamente</string>
 </resources>

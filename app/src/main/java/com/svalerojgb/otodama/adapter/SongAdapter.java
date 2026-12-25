@@ -1,6 +1,7 @@
 package com.svalerojgb.otodama.adapter;
 
 import android.content.Context;
+import android.content.Intent;
 import android.content.res.ColorStateList;
 import android.graphics.Color;
 import android.view.LayoutInflater;
@@ -18,6 +19,7 @@ import com.google.android.material.chip.Chip;
 import com.svalerojgb.otodama.R;
 import com.svalerojgb.otodama.domain.EmotionSummary;
 import com.svalerojgb.otodama.domain.Song;
+import com.svalerojgb.otodama.view.DetailSongView;
 
 import java.util.List;
 
@@ -48,6 +50,13 @@ public class SongAdapter extends RecyclerView.Adapter<SongAdapter.SongHolder> {
 
         setVisibilityChip(holder.chipVisibility, Boolean.TRUE.equals(song.getIsPublic()));
         setEmotionChip(holder.chipEmotion, song.getEmotion());
+
+        // al pulsar la tarjeta abre el detalle pasandole el id de la cancion
+        holder.itemView.setOnClickListener(v -> {
+            Intent intent = new Intent(context, DetailSongView.class);
+            intent.putExtra("songId", song.getId());
+            context.startActivity(intent);
+        });
     }
 
     // cambia texto, icono y colores del chip segun si la cancion es publica o privada

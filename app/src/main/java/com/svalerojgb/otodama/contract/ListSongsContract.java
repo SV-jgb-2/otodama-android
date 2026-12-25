@@ -1,5 +1,8 @@
 package com.svalerojgb.otodama.contract;
 
+import androidx.annotation.StringRes;
+
+import com.svalerojgb.otodama.R;
 import com.svalerojgb.otodama.domain.Song;
 
 import java.util.List;
@@ -10,7 +13,7 @@ public interface ListSongsContract {
     interface Model {
         interface OnListSongsListener {
             void onListSongsSuccess(List<Song> songs);
-            void onListSongsError(String errorMessage);
+            void onListSongsError(@StringRes int errorResId);
         }
         void getSongs(OnListSongsListener listener);
         void getSongsByUser(long userId, String artistName, Long emotionId, Long spotId, OnListSongsListener listener);
@@ -19,8 +22,8 @@ public interface ListSongsContract {
     // solo habla con presenter
     interface View {
         void showSongs(List<Song> songs);
-        void showMessage(String message);
-        void showErrorMessage(String errorMessage);
+        void showMessage(@StringRes int messageResId);
+        void showErrorMessage(@StringRes int errorResId);
     }
 
     // Hace de puente entre ambos
