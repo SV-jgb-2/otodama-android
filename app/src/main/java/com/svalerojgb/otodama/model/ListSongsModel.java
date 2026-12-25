@@ -2,6 +2,7 @@ package com.svalerojgb.otodama.model;
 
 import androidx.annotation.NonNull;
 
+import com.svalerojgb.otodama.R;
 import com.svalerojgb.otodama.api.OtodamaApi;
 import com.svalerojgb.otodama.api.OtodamaApiInterface;
 import com.svalerojgb.otodama.contract.ListSongsContract;
@@ -24,7 +25,7 @@ public class ListSongsModel implements ListSongsContract.Model{
                 if (response.code() == 200) {
                     listener.onListSongsSuccess(response.body());
                 } else  {
-                    listener.onListSongsError("No se ha podido cargar los datos");
+                    listener.onListSongsError(R.string.error_load_songs);
                 }
             }
 
@@ -32,7 +33,7 @@ public class ListSongsModel implements ListSongsContract.Model{
             public void onFailure(@NonNull Call<List<Song>> call, @NonNull Throwable t) {
                 //noinspection CallToPrintStackTrace
                 t.printStackTrace();
-                listener.onListSongsError("Error invocando a la API");
+                listener.onListSongsError(R.string.error_network);
             }
         });
     }
@@ -46,7 +47,7 @@ public class ListSongsModel implements ListSongsContract.Model{
                 if (response.code() == 200) {
                     listener.onListSongsSuccess(response.body());
                 } else  {
-                    listener.onListSongsError("No se ha podido cargar los datos");
+                    listener.onListSongsError(R.string.error_load_songs);
                 }
             }
 
@@ -54,7 +55,7 @@ public class ListSongsModel implements ListSongsContract.Model{
             public void onFailure(@NonNull Call<List<Song>> call, @NonNull Throwable t) {
                 //noinspection CallToPrintStackTrace
                 t.printStackTrace();
-                listener.onListSongsError("Error invocando a la API");
+                listener.onListSongsError(R.string.error_network);
             }
         });
     }
