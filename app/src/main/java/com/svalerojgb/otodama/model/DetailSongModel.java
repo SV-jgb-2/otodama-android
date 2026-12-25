@@ -23,9 +23,9 @@ public class DetailSongModel implements DetailSongsContract.Model{
                 if (response.code() == 200) {
                     listener.onDetailSongSuccess(response.body());;
                 } else if (response.code() == 400) {
-                    listener.onDetailSongError(R.string.error_bad_request);
+                    listener.onDetailSongError(R.string.error_400_bad_request);
                 } else if (response.code() == 404) {
-                    listener.onDetailSongError(R.string.error_song_not_found);
+                    listener.onDetailSongError(R.string.error_404_song_not_found);
                 } else {
                     listener.onDetailSongError(R.string.error_network);
                 }
@@ -49,11 +49,11 @@ public class DetailSongModel implements DetailSongsContract.Model{
                 if (response.code() == 204) {
                     listener.onDeleteSongSuccess();
                 } else if (response.code() == 400) {
-                    listener.onDetailSongError(R.string.error_bad_request);
+                    listener.onDetailSongError(R.string.error_400_bad_request);
                 } else if (response.code() == 404) {
-                    listener.onDetailSongError(R.string.error_song_not_found);
+                    listener.onDetailSongError(R.string.error_404_song_not_found);
                 } else if (response.code() == 409) {
-                    listener.onDetailSongError(R.string.error_delete_song_conflict);
+                    listener.onDetailSongError(R.string.error_409_song_delete_conflict);
                 } else {
                     listener.onDetailSongError(R.string.error_network);
                 }
